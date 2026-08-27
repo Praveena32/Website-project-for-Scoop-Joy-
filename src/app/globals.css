@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --cream: 45 60% 98%;
+    --mint: 156 70% 92%;
+    --berry: 338 85% 52%;
+    --raspberry: 328 85% 45%;
+    --charcoal: 224 28% 13%;
+    --mango: 38 98% 53%;
+    --lavender: 262 83% 58%;
+    --cotton-candy: 330 100% 96%;
+    --pistachio: 142 55% 46%;
+    --caramel: 28 88% 54%;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[hsl(var(--cream))] text-[hsl(var(--charcoal))] antialiased selection:bg-pink-200 selection:text-pink-900;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-radial-glow {
+    background: radial-gradient(circle, rgba(244, 63, 94, 0.15) 0%, rgba(251, 191, 36, 0.1) 40%, rgba(255, 255, 255, 0) 70%);
+  }
+
+  .bg-sprinkles {
+    background-image: radial-gradient(#ec4899 0.75px, transparent 0.75px), radial-gradient(#3b82f6 0.75px, #fdf2f8 0.75px);
+    background-size: 30px 30px;
+    background-position: 0 0, 15px 15px;
+  }
+}
+
